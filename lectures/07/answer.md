@@ -132,6 +132,6 @@ REPORT Duration: 2939.70 ms
 <!-- 宿題まで書き終え、もう AWS を使わないと決めたときに片付けて、この欄を書いて push します。
      期限を過ぎても発展を続ける場合は「後で行う」を選んで予定の時期を書き、片付けたらこの欄を書き直して push します。 -->
 
-- 片付けの状況：後で行う（予定の時期：提出後、AWSでの作業を終えた時点）
-- `terraform destroy` の最後の行：
-- state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：
+- 片付けの状況：済（2026年12月14日）。AWS CLIでS3、CloudFront、Lambda、API Gateway、Cognito、CloudWatch Logsの削除を確認した。
+- `terraform destroy` の最後の行：保存した削除計画を `terraform apply` で適用し、`Apply complete! Resources: 0 added, 0 changed, 37 destroyed.` と表示された。
+- state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：スクリプトがAWS CLIの引数エラーで停止したため、AWS CLIで版と削除マーカー48件を消去し、バケット `simplechat-tfstate-[伏字]-us-east-1` を削除した。
